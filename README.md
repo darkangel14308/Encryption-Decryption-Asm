@@ -1,4 +1,4 @@
-# Text Encryption and Decryption System (8086 / EMU8086)
+# Hexadecimal cryptography (8086 / EMU8086)
 
 COAL Lab project: a menu-driven console program written in Intel 8086 assembly. It encrypts and decrypts a text message with single-byte XOR.
 
